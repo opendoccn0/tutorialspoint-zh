@@ -1,0 +1,7 @@
+# 讨论瓦丁
+
+* * *
+
+Vaadin 是一种用于创建丰富互联网内容的开源技术。它基于Java并支持Java Script和Ajax。这可以使用 Google Web Tool 进行扩展，以支持客户端浏览器中的额外功能。Vaadin 框架提供的功能使您无需使用 HTML、XML 等即可开发 Web 内容。因此，使用 Vaadin，您可以使用 JAVA 作为编程语言来创建前端和后端。本教程向您介绍了 Vaadin 的基本概念，让您能够轻松地在软件开发项目中使用它。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df3dca2632337914%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff289dc136373cbc%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fvaadin%2Fvaadin_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df3dca2632337914%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff289dc136373cbc%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fvaadin%2Fvaadin_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)

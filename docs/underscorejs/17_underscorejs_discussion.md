@@ -1,0 +1,7 @@
+# Underscore.JS - 讨论
+
+* * *
+
+Underscore.JS 是一个流行的基于 javascript 的库，它提供了 100 多个函数来促进 Web 开发。它提供了辅助函数，如映射、过滤器、调用以及函数绑定、JavaScript 模板、深度相等检查、创建索引等。Underscore.JS 可以直接在浏览器中使用，也可以与 Node.js 一起使用。使用 JavaScript 处理对象可能非常具有挑战性，特别是当您需要对它们进行大量操作时。Underscore 附带许多功能，可以简化您使用对象的工作。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2ecce7741a9438%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff30763c842b97cc%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Funderscorejs%2Funderscorejs_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2ecce7741a9438%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff30763c842b97cc%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Funderscorejs%2Funderscorejs_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
