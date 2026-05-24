@@ -36,6 +36,8 @@ def get_toc(link, name):
             # if not sub_link.startswith(f'/{name}/'):
             #     continue
             if sub_link.count('/') < 2: continue
+            if sub_link.startswith('https://') or sub_link.startswith('http://'):
+                continue
             name = no + '_' + sub_link.split('/')[2][:-4]
             toc.append([name, 'https://www.tutorialspoint.cn' + el.attr('href')])
         else:
