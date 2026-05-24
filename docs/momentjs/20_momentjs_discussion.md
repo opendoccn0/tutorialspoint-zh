@@ -1,0 +1,7 @@
+# 讨论 MomentJS
+
+* * *
+
+MomentJS 是一个 JavaScript 库，它可以帮助您以非常简单的方式解析、验证、操作和显示 JavaScript 中的日期和时间。MomentJS 可以直接在浏览器中使用，也可以与 Node.js 一起使用。使用 JavaScript 处理日期和时间可能非常具有挑战性，特别是当您需要对日期进行大量操作时。MomentJS 具有许多功能，可以简化您使用日期和时间的工作。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df24fdbbdc530fdc%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff11be27da259bdc%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fmomentjs%2Fmomentjs_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df24fdbbdc530fdc%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff11be27da259bdc%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fmomentjs%2Fmomentjs_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
