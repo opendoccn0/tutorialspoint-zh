@@ -1,0 +1,7 @@
+# 讨论 TypeScript
+
+* * *
+
+TypeScript 可让您按照自己真正想要的方式编写 JavaScript。TypeScript 是 JavaScript 的类型化超集，可编译为纯 JavaScript。TypeScript 是纯面向对象的，具有类、接口和静态类型，如 C# 或 Java。流行的 JavaScript 框架**Angular 2.0**是用 TypeScript 编写的。掌握 TypeScript 可以帮助程序员编写面向对象的程序，并将其编译为 JavaScript，无论是在服务器端还是客户端。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df13f4957fd8ef3c%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff33aa20ac96c98%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Ftypescript%2Ftypescript_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df13f4957fd8ef3c%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff33aa20ac96c98%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Ftypescript%2Ftypescript_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
