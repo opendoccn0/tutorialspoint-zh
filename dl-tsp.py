@@ -48,7 +48,7 @@ def get_page_html(link):
     else:
         html = request_retry('GET', link).text
         rt = pq(html)
-        el_title = rt.find('#mainContent>h1')
+        el_title = rt.find('#mainContent>h1').eq(0)
         title = el_title.text().strip()
         el_title.remove()
         content = rt.find('#mainContent').html()
