@@ -1,0 +1,7 @@
+# 讨论 Joomla
+
+* * *
+
+Joomla 是一个开源内容管理系统 (CMS)，用于构建网站和在线应用程序。它是免费且可扩展的，分为前端模板和后端模板（管理员）。Joomla 是使用 PHP、面向对象编程、软件设计模式和 MySQL（用于存储数据）开发的。本教程将教您 Joomla 的基础知识，您可以使用它轻松创建网站。本教程分为 Joomla 基础知识、Joomla 菜单、Joomla 模块、Joomla 全局设置和 Joomla 高级等部分。每个部分都包含相关主题以及解释 Joomla 管理屏幕的屏幕截图。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfae83dc09b3e28%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff2757b39d12bd14%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fjoomla%2Fjoomla_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfae83dc09b3e28%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff2757b39d12bd14%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fjoomla%2Fjoomla_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
