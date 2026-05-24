@@ -1,0 +1,7 @@
+# 使用 DAX 讨论数据建模
+
+* * *
+
+DAX 函数在使用 DAX 进行数据建模和报告方面发挥着重要作用。它是 DAX 语言中提供的内置函数，可帮助您在数据模型上执行常用的数据计算。在本教程中，您将学习基于 Power Pivot 数据模型使用 DAX 进行数据建模和分析。在继续学习的过程中，您将了解 Power Pivot、DAX 和 DAX 函数在数据建模和分析中的不同方面。在本教程结束时，您将能够使用 DAX 针对手头的任何上下文执行数据建模和分析。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2e1f7d4083343%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff1001508a0b752%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fdata_modeling_with_dax%2Fdata_modeling_with_dax_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2e1f7d4083343%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff1001508a0b752%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fdata_modeling_with_dax%2Fdata_modeling_with_dax_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
