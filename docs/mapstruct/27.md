@@ -1,0 +1,1 @@
+# MapStruct 有用资源

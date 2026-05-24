@@ -1,0 +1,204 @@
+# MapStruct - 使用defaultValue
+
+* * *
+
+使用 Mapstruct，我们可以使用 @Mapping 注释的 defaultValue 属性在源属性为 null 的情况下传递默认值。
+
+## 句法
+
+```
+@Mapping(target = "target-property", source="source-property" 
+   defaultValue = "default-value")
+
+```
+
+这里
+
+*   **默认值**- 如果源属性为空，则目标属性将设置为默认值。
+
+以下示例演示了相同的内容。
+
+## 例子
+
+打开项目映射，如Eclipse 中[使用常量映射](/mapstruct/mapstruct_using_constant.htm)章节中更新的那样。
+
+使用以下代码更新 CarEntity.java -
+
+*CarEntity.java*
+
+```
+package com.tutorialspoint.entity;
+import java.util.GregorianCalendar;
+
+public class CarEntity {
+   private int id;
+   private double price;
+   private GregorianCalendar manufacturingDate;
+   private String name;
+   public int getId() {
+      return id;
+   }
+   public void setId(int id) {
+      this.id = id;
+   }
+   public double getPrice() {
+      return price;
+   }
+   public void setPrice(double price) {
+      this.price = price;
+   }
+   public GregorianCalendar getManufacturingDate() {
+      return manufacturingDate;
+   }
+   public void setManufacturingDate(GregorianCalendar manufacturingDate) {
+      this.manufacturingDate = manufacturingDate;
+   }
+   public String getName() {
+      return name;
+   }
+   public void setName(String name) {
+      this.name = name;
+   }
+}
+
+```
+
+使用以下代码更新 Car.java -
+
+*汽车.java*
+
+```
+package com.tutorialspoint.model;
+
+public class Car {
+   private int id;
+   private String price;
+   private String manufacturingDate;
+   private String brand;
+   private String name;
+   public int getId() {
+      return id;
+   }
+   public void setId(int id) {
+      this.id = id;
+   }
+   public String getPrice() {
+      return price;
+   }
+   public void setPrice(String price) {
+      this.price = price;
+   }
+   public String getManufacturingDate() {
+      return manufacturingDate;
+   }
+   public void setManufacturingDate(String manufacturingDate) {
+      this.manufacturingDate = manufacturingDate;
+   }
+   public String getBrand() {
+      return brand;
+   }
+   public void setBrand(String brand) {
+      this.brand = brand;
+   }
+   public String getName() {
+      return name;
+   }
+   public void setName(String name) {
+      this.name = name;
+   }
+}
+
+```
+
+使用以下代码更新 CarMapper.java -
+
+*CarMapper.java*
+
+```
+package com.tutorialspoint.mapper;
+
+import org.mapstruct.Mapper;
+import org.mapstruct.Mapping;
+import com.tutorialspoint.entity.CarEntity;
+import com.tutorialspoint.model.Car;
+
+@Mapper
+public interface CarMapper {
+   @Mapping(source = "name", target = "name", defaultValue = "Sample")
+   @Mapping(target = "brand", constant = "BMW")
+   @Mapping(source = "price", target = "price", numberFormat = "$#.00")
+   @Mapping(source = "manufacturingDate", target = "manufacturingDate", dateFormat = "dd.MM.yyyy")
+   Car getModelFromEntity(CarEntity carEntity);
+}
+
+```
+
+使用以下代码更新 CarMapperTest.java -
+
+*CarMapperTest.java*
+
+```
+package com.tutorialspoint.mapping;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import java.util.GregorianCalendar;
+import org.junit.jupiter.api.Test;
+import org.mapstruct.factory.Mappers;
+import com.tutorialspoint.entity.CarEntity;
+import com.tutorialspoint.mapper.CarMapper;
+import com.tutorialspoint.model.Car;
+
+public class CarMapperTest {
+   private CarMapper carMapper = Mappers.getMapper(CarMapper.class);
+
+   @Test
+   public void testEntityToModel() {
+      CarEntity entity = new CarEntity();
+      entity.setPrice(345000);
+      entity.setId(1);
+      entity.setManufacturingDate(new GregorianCalendar(2015, 3, 5));
+      Car model = carMapper.getModelFromEntity(entity);
+      assertEquals(model.getPrice(), "$345000.00");
+      assertEquals(entity.getId(), model.getId());
+      assertEquals("05.04.2015", model.getManufacturingDate());
+      assertEquals("Sample", model.getName());
+      assertEquals("BMW", model.getBrand());
+   }
+}
+
+```
+
+运行以下命令来测试映射。
+
+```
+mvn clean test
+
+```
+
+## 输出
+
+一旦命令成功。验证输出。
+
+```
+mvn clean test
+[INFO] Scanning for projects...
+...
+[INFO] --- maven-surefire-plugin:2.12.4:test (default-test) @ mapping ---
+[INFO] Surefire report directory: \mvn\mapping\target\surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running com.tutorialspoint.mapping.CarMapperTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 sec
+Running com.tutorialspoint.mapping.DeliveryAddressMapperTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 sec
+Running com.tutorialspoint.mapping.StudentMapperTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 sec
+
+Results :
+
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+...
+
+```
