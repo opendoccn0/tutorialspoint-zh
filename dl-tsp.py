@@ -19,7 +19,7 @@ def get_tut_links():
         links.append([name, link])
     return links
 
-def get_toc(link):
+def get_toc(link, name):
     st = int(sys.argv[1]) if len(sys.argv) > 1 else 0
     html = request_retry('GET', link).text
     rt = pq(html)
@@ -30,7 +30,9 @@ def get_toc(link):
         if i < st: continue
         el = pq(el)
         no = str(i).zfill(l)
+        sub_link = el.attr('href')
         if el.attr('href'):
+            
             name = no + '_' + el.attr('href').split('/')[2][:-4]
             toc.append([name, 'https://www.tutorialspoint.cn' + el.attr('href')])
         else:
@@ -63,7 +65,7 @@ def main():
         os.makedirs(pj_dir, exist_ok=True)
         img_dir = path.join(pj_dir, 'img')
         os.makedirs(img_dir, exist_ok=True)
-        toc = get_toc(l)
+        toc = get_toc(l, n)
         for n, ll in toc:
             print(ll)
             html = get_page_html(ll)
