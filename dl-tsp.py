@@ -1,0 +1,81 @@
+from BookerDownloadTool.util import request_retry
+from pyquery import PyQuery as pq
+from EpubCrawler.img import process_img
+from BookerMarkdownTool.tomd import tomd
+import os
+from os import path
+import sys
+import subprocess as subp
+
+def get_tut_links():
+    url = 'https://www.tutorialspoint.cn/'
+    html = request_retry('GET', url).text
+    rt = pq(html)
+    links = []
+    for el in rt.find('.menu li a'):
+        el = pq(el)
+        name = el.attr('href').split('/')[1]
+        link = 'https://www.tutorialspoint.cn' + el.attr('href')
+        links.append([name, link])
+    return links
+
+def get_toc(link):
+    st = int(sys.argv[1]) if len(sys.argv) > 1 else 0
+    html = request_retry('GET', link).text
+    rt = pq(html)
+    toc = []
+    el_links = rt.find('.toc li.heading, .toc li a')
+    l = len(str(len(el_links)))
+    for i, el in enumerate(el_links):
+        if i < st: continue
+        el = pq(el)
+        no = str(i).zfill(l)
+        if el.attr('href'):
+            name = no + '_' + el.attr('href').split('/')[2][:-4]
+            toc.append([name, 'https://www.tutorialspoint.cn' + el.attr('href')])
+        else:
+            toc.append([no, el.text().strip()])
+    toc[0][0] = 'README'
+    return toc
+
+def get_page_html(link):
+    if not link.startswith('https://'):
+        return f'<h1>{link}</h1>'
+    else:
+        html = request_retry('GET', link).text
+        rt = pq(html)
+        el_title = rt.find('#mainContent>h1')
+        title = el_title.text().strip()
+        el_title.remove()
+        content = rt.find('#mainContent').html()
+        return f'<h1>{title}</h1>\n{content}'
+
+def main():
+    out_dir = './docs'
+    os.makedirs(out_dir, exist_ok=True)
+
+    links = get_tut_links()
+    for n, l in links:
+        print(n)
+        pj_dir = path.join(out_dir, n)
+        if path.isdir(pj_dir):
+            continue
+        os.makedirs(pj_dir, exist_ok=True)
+        img_dir = path.join(pj_dir, 'img')
+        os.makedirs(img_dir, exist_ok=True)
+        toc = get_toc(l)
+        for n, ll in toc:
+            print(ll)
+            html = get_page_html(ll)
+            imgs = {}
+            html = process_img(html, imgs, page_url='https://www.tutorialspoint.com')
+            md = tomd(html)
+            print(html, md)
+            ofname = path.join(pj_dir, f'{n}.md')
+            open(ofname, 'w', encoding='utf8').write(md)          
+            for iname, img in imgs.items():
+                iname = path.join(img_dir, iname)
+                open(iname, 'wb').write(img)
+        subp.run(['md-tool', 'summary', pj_dir], shell=True)
+
+if __name__ == '__main__': main()
