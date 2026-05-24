@@ -1,0 +1,1 @@
+# Cassandra CQL 类型
