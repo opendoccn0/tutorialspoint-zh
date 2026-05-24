@@ -1,0 +1,7 @@
+# 讨论网站开发
+
+* * *
+
+网站可以定义为多个彼此相关的网页的集合，可以使用 Internet Explorer、Mozilla、Google Chrome 或 Opera 等浏览器访问主页来访问。在本教程中，我们将从最简单到最高级的方式解释网站开发的概念。它将帮助新手用户了解有关网站及其设计和维护的所有信息。同时，本教程提供了足够的材料，甚至可以帮助系统管理员扩大他们对网站的了解。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df1d65e8050c78d%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff1a75175cc28cd%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fwebsite_development%2Fwebsite_development_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df1d65e8050c78d%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff1a75175cc28cd%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fwebsite_development%2Fwebsite_development_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
