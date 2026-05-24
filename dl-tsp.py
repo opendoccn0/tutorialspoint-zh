@@ -40,7 +40,7 @@ def get_toc(link):
 
 def get_page_html(link):
     if not link.startswith('https://'):
-        return f'<h1>{link}</h1>'
+        return f'<html><body><h1>{link}</h1></body></html>'
     else:
         html = request_retry('GET', link).text
         rt = pq(html)
@@ -48,7 +48,7 @@ def get_page_html(link):
         title = el_title.text().strip()
         el_title.remove()
         content = rt.find('#mainContent').html()
-        return f'<h1>{title}</h1>\n{content}'
+        return f'<html><body><h1>{title}</h1>\n{content}</body></html>'
 
 def main():
     out_dir = './docs'
@@ -70,7 +70,6 @@ def main():
             imgs = {}
             html = process_img(html, imgs, page_url='https://www.tutorialspoint.com')
             md = tomd(html)
-            print(html, md)
             ofname = path.join(pj_dir, f'{n}.md')
             open(ofname, 'w', encoding='utf8').write(md)          
             for iname, img in imgs.items():
