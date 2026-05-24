@@ -1,0 +1,7 @@
+# 讨论并行计算机体系结构
+
+* * *
+
+并行计算机体系结构是在任何时间在技术和成本给定的限制内组织所有资源以最大化性能和可编程性的方法。它通过使用越来越多的处理器为计算机系统的开发增加了一个新的维度。本教程涵盖与并行计算机体系结构相关的基础知识，讨论与该主题相关的各种概念和术语。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df209f85391891ac%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff33436943a37bdc%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fparallel_computer_architecture%2Fparallel_computer_architecture_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df209f85391891ac%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff33436943a37bdc%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fparallel_computer_architecture%2Fparallel_computer_architecture_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
