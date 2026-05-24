@@ -1,0 +1,7 @@
+# 讨论 RSpec
+
+* * *
+
+RSpec 是 Ruby 编程语言的单元测试框架。RSpec 与 JUnit 等传统 xUnit 框架不同，因为 RSpec 是Behave驱动的开发工具。这意味着，用 RSpec 编写的测试重点关注正在测试的应用程序的“Behave”。RSpec 并不强调应用程序如何工作，而是强调它的Behave方式，换句话说，应用程序实际执行的操作。本教程将向您展示在使用 Ruby 构建应用程序时如何使用 RSpec 来测试代码。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2915e394572528%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff2610d7c1148d4%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Frspec%2Frspec_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2915e394572528%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff2610d7c1148d4%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Frspec%2Frspec_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
