@@ -62,19 +62,21 @@ def main():
     for n, l in links:
         print(n)
         pj_dir = path.join(out_dir, n)
-        if path.isdir(pj_dir):
-            continue
+        # if path.isdir(pj_dir):
+        #     continue
         os.makedirs(pj_dir, exist_ok=True)
         img_dir = path.join(pj_dir, 'img')
         os.makedirs(img_dir, exist_ok=True)
         toc = get_toc(l, n)
         for n, ll in toc:
             print(ll)
+            ofname = path.join(pj_dir, f'{n}.md')
+            if path.isfile(ofname):
+                continue
             html = get_page_html(ll)
             imgs = {}
             html = process_img(html, imgs, page_url='https://www.tutorialspoint.com')
             md = tomd(html)
-            ofname = path.join(pj_dir, f'{n}.md')
             open(ofname, 'w', encoding='utf8').write(md)          
             for iname, img in imgs.items():
                 iname = path.join(img_dir, iname)
