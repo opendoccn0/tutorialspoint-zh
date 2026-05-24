@@ -1,0 +1,7 @@
+# 讨论 JSON
+
+* * *
+
+JSON 或 JavaScript 对象表示法是一种轻量级的基于文本的开放标准，专为人类可读的数据交换而设计。JSON 格式最初由 Douglas Crockford 指定，并在 RFC 4627 中进行了描述。JSON 的官方互联网媒体类型是 application/json。JSON 文件扩展名为 .json。本教程将帮助您了解 JSON 及其在各种编程语言（例如 PHP、PERL、Python、Ruby、Java 等）中的使用。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfa0e2ee372b1d4%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff17115d72db18d%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fjson%2Fjson_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfa0e2ee372b1d4%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff17115d72db18d%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fjson%2Fjson_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
