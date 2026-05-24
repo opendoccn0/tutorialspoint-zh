@@ -1,0 +1,1 @@
+# JavaMail API 协议
