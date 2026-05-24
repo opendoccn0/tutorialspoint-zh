@@ -1,0 +1,11 @@
+# 讨论 Perl
+
+* * *
+
+Perl 是 Larry Wall 开发的一种编程语言，专门用于文本处理。它代表**实用提取和报告语言**。它可以在多种平台上运行，例如Windows、Mac OS 和各种版本的UNIX。本教程提供了对 Perl 的完整理解。
+
+[//tempest.services.disqus.com/ads-iframe/taboola/?position=top&shortname=tutorialspoint&experiment=prebidbidisrequired&variant=active&service=dynamic&anchorColor=%230000ee&colorScheme=light&sourceUrl=http%3A%2F%2F127.0.0.1%2Ftutorialspoint%2Fadmin%2Ffanyi%2Fdocs%3Fid%3D17943&typeface=sans-serif&disqus_version=current](//tempest.services.disqus.com/ads-iframe/taboola/?position=top&shortname=tutorialspoint&experiment=prebidbidisrequired&variant=active&service=dynamic&anchorColor=%230000ee&colorScheme=light&sourceUrl=http%3A%2F%2F127.0.0.1%2Ftutorialspoint%2Fadmin%2Ffanyi%2Fdocs%3Fid%3D17943&typeface=sans-serif&disqus_version=current)
+
+[https://disqus.com/embed/comments/?base=default&f=tutorialspoint&t_u=http%3A%2F%2F127.0.0.1%2Ftutorialspoint%2Fadmin%2Ffanyi%2Fdocs%3Fid%3D17943&t_d=Getting%20Started%20with%20Redux%20%C2%B7%20Redux&t_t=Getting%20Started%20with%20Redux%20%C2%B7%20Redux&s_o=default#version=e25f151ccd88ed634d1c60437bdff38c](https://disqus.com/embed/comments/?base=default&f=tutorialspoint&t_u=http%3A%2F%2F127.0.0.1%2Ftutorialspoint%2Fadmin%2Ffanyi%2Fdocs%3Fid%3D17943&t_d=Getting%20Started%20with%20Redux%20%C2%B7%20Redux&t_t=Getting%20Started%20with%20Redux%20%C2%B7%20Redux&s_o=default#version=e25f151ccd88ed634d1c60437bdff38c)
+
+[//tempest.services.disqus.com/ads-iframe/taboola/?position=bottom&shortname=tutorialspoint&experiment=prebidbidisrequired&variant=active&service=dynamic&anchorColor=%230000ee&colorScheme=light&sourceUrl=http%3A%2F%2F127.0.0.1%2Ftutorialspoint%2Fadmin%2Ffanyi%2Fdocs%3Fid%3D17943&typeface=sans-serif&disqus_version=current](//tempest.services.disqus.com/ads-iframe/taboola/?position=bottom&shortname=tutorialspoint&experiment=prebidbidisrequired&variant=active&service=dynamic&anchorColor=%230000ee&colorScheme=light&sourceUrl=http%3A%2F%2F127.0.0.1%2Ftutorialspoint%2Fadmin%2Ffanyi%2Fdocs%3Fid%3D17943&typeface=sans-serif&disqus_version=current)
