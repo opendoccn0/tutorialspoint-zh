@@ -17,7 +17,8 @@ def get_tut_links():
         if i < st: continue
         el = pq(el)
         name = el.attr('href').split('/')[1]
-        link = 'https://www.tutorialspoint.cn' + el.attr('href')
+        link = el.attr('href')
+        link = 'https://www.tutorialspoint.cn' + link
         links.append([name, link])
     return links
 
