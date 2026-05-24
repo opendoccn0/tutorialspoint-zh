@@ -1,0 +1,104 @@
+# JavaTuples - KeyValue 类
+
+* * *
+
+## 介绍
+
+org.javatuples.KeyValue类表示一个元组，其中包含两个元素**，**位置 0 和 1 分别重命名为“key”和“value”。
+
+## 类别声明
+
+**以下是org.javatuples.KeyValue**类的声明-
+
+```
+public final class KeyValue<A,B>
+   extends Tuple
+      implements IValue0<A>, IValue1<B>
+
+```
+
+## 类构造函数
+
+| 先生。 | 构造函数及描述 |
+| 1 | **KeyValue(A值0,B值1)**这将创建一个键值元组。 |
+
+## 类方法
+
+| 先生。 | 方法及说明 |
+| 1 | **静态 <X> KeyValue<X,X> fromArray(X[] 数组)**从数组创建元组。 |
+| 2 | **静态 <X> KeyValue<X,X> fromCollection(Collection<X> 集合)**从集合创建元组。 |
+| 3 | **static <X> KeyValue<X,X> fromIterable(Iterable<X> 可迭代)**从可迭代创建元组。 |
+| 4 | **static <X> KeyValue<X,X> fromIterable(Iterable<X> iterable, int index)**从指定索引开始，从可迭代创建元组。 |
+| 5 | **一个 getKey()**归还钥匙。 |
+| 6 | **int getSize()**返回元组的大小。 |
+| 7 | **一个 getValue()**返回元组的值。 |
+| 8 | **<X> KeyValue<X,B> setKey(X 键)**设置标签并返回元组。 |
+| 9 | **<X> KeyValue<A,Y> setValue(Y 值)**设置值并返回元组。 |
+| 10 | **静态 <A,B> KeyValue<A,B> with(A 值 0, B 值 1)**使用给定值创建元组。 |
+
+## 方法继承
+
+该类继承了以下类的方法 -
+
+*   org.javatuples.Tuple
+
+*   目的
+
+## 例子
+
+让我们看看 KeyValue 类的实际应用。在这里我们将看到如何使用各种方法。
+
+**在C:\>JavaTuples**中创建一个名为 TupleTester 的 java 类文件。
+
+*文件：TupleTester.java*
+
+```
+package com.tutorialspoint;
+import java.util.ArrayList;
+import java.util.List;
+import org.javatuples.KeyValue;
+public class TupleTester {
+   public static void main(String args[]){
+      KeyValue<Integer, Integer> keyValue = KeyValue.with(5,6);
+      System.out.println(keyValue);
+      List<Integer> list = new ArrayList<>();
+      list.add(1);
+      list.add(2);
+      Integer key = KeyValue.getKey();
+      System.out.println(key);
+      Integer value = KeyValue.getValue();
+      System.out.println(value);
+      KeyValue<Integer, Integer> keyValue1 = KeyValue.fromCollection(list);   
+      System.out.println(keyValue1);
+   }
+}
+
+```
+
+**验证结果**
+
+**使用javac**编译器编译类，如下所示 -
+
+```
+C:\JavaTuples>javac -cp javatuples-1.2.jar ./com/tutorialspoint/TupleTester.java
+
+```
+
+现在运行 TupleTester 查看结果 -
+
+```
+C:\JavaTuples>java  -cp .;javatuples-1.2.jar com.tutorialspoint.TupleTester
+
+```
+
+## 输出
+
+验证输出
+
+```
+[5, 6]
+5
+6
+[1, 2]
+
+```
