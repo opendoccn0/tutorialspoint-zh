@@ -32,8 +32,8 @@ def get_toc(link, name):
         no = str(i).zfill(l)
         sub_link = el.attr('href')
         if sub_link:
-            if not sub_link.startswith(f'/{name}/'):
-                continue
+            # if not sub_link.startswith(f'/{name}/'):
+            #     continue
             name = no + '_' + sub_link.split('/')[2][:-4]
             toc.append([name, 'https://www.tutorialspoint.cn' + el.attr('href')])
         else:
