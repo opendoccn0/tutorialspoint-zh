@@ -1,0 +1,7 @@
+# 讨论 Magento
+
+* * *
+
+Magento 是一款开源电子商务软件，由 Varien Inc. 创建，对于在线业务很有用。它具有灵活的模块化架构，并且可通过许多对用户有帮助的控制选项进行扩展。Magento 使用电子商务平台，为组织提供终极电子商务解决方案和广泛的支持网络。本教程将教您 Magento 的基础知识，您可以使用它轻松创建网站。本教程分为多个部分，每个部分都包含相关主题以及解释 Magento 管理屏幕的屏幕截图。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df33725b0d13c19%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff29d8426061d84c%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fmagento%2Fmagento_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df33725b0d13c19%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff29d8426061d84c%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fmagento%2Fmagento_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
