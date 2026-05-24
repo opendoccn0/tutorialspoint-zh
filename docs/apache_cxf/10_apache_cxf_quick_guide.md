@@ -1,6 +1,8 @@
-# Apache CXF - 快速指南 Apache CXF - 简介 Apache CXF 与 POJO Apache CXF 与 JAX-WS 首先使用 WSDL 的 Apache CXF Apache CXF 与 JAX-RS
+# Apache CXF - 快速指南
 
 * * *
+
+# Apache CXF - 简介
 
 在当今的环境中，您可以使用多个选项来创建 Web 服务应用程序。您可以使用多种标准且广泛接受的协议中的一种或多种进行通信。例如[SOAP](https://www.w3.org/TR/soap/)、 XML/HTTP 、[RESTful HTTP](https://en.wikipedia.org/wiki/Representational_state_transfer)和[CORBA](https://www.corba.org/)（通用对象请求代理架构），它在过去非常流行，但现在不那么常用了。
 
@@ -23,6 +25,8 @@
 为了简单起见，我们使用 Maven 及其命令行界面。您可以使用您喜欢的 IDE 来创建 Maven 项目。
 
 在下一章中，让我们从第一章开始。
+
+# Apache CXF 与 POJO
 
 在本章中，您将学习如何开发一个简单的 Web 应用程序来向用户发送问候消息。Web 服务项目使用[WSDL](https://www.w3.org/TR/2001/NOTE-wsdl-20010315)模型。CXF 允许您通过提供一个简单的前端将 Apache CXF API 映射到底层 WSDL 来隐藏此 WSDL 模型。
 
@@ -434,6 +438,8 @@ Hi tutorialspoint
 
 在下一章中，我们将学习如何在 JAX-WS（Apache CXF API for XML Web Services）项目中使用 CXF。
 
+# Apache CXF 与 JAX-WS
+
 在此 JAX-WS 应用程序中，我们将像早期的 POJO 应用程序一样使用 Apache CXF-first 方法。首先我们将为我们的网络服务创建一个界面。
 
 ## 声明服务接口
@@ -778,6 +784,8 @@ public final class Client {
  ******现在，我们准备使用该服务，首先通过调用**服务**实例上的**getPort**方法来获取服务接口。最后，我们调用**greetings**方法在控制台上打印问候消息。
 
  ****现在，您已经通过使用 Apache CXF-First 方法了解了 CXF 的基础知识，接下来您将在下一章中学习如何通过 WSDL-First 方法使用 CXF。
+
+# 首先使用 WSDL 的 Apache CXF
 
 您开发的 CXF-POJO 应用程序导致客户端和服务器之间的耦合非常紧密。直接访问服务接口也会带来严重的安全威胁。因此，通常需要客户端和服务器之间的解耦，这可以通过使用 WSDL（Web 服务描述语言）来实现。
 
@@ -1374,6 +1382,8 @@ hi drsarang
 ```
 
 到目前为止，您已经了解了如何将 CXF 与 Apache CXF-First 和 WSDL-First 架构结合使用。在 Apache CXF-First 方法中，您使用 POJO 和CXF 库中的**ServerFactoryBean**类来创建服务器。要创建客户端，您使用了CXF 库中的**ClientProxyFactoryBean**类。在 WSDL-First 方法中，您使用**Endpoint**类在所需的 URL 和指定的实现者处发布服务。您现在可以扩展这些技术以集成不同的协议和传输。
+
+# Apache CXF 与 JAX-RS
 
 在继续本章之前，我们假设您知道如何用 Java 编写 RESTful Web 服务。我将向您展示如何在 JAX-RS（RESTful Web 服务的 Java API）之上使用 CXF。我们将创建一个网络服务来维护最新电影的列表。当用户请求电影时，他在请求中指定电影ID，服务器将找到该电影并将其返回给客户端。在我们的小例子中，我们将简单地将电影名称返回给客户端，而不是实际的二进制 MP4 文件。那么让我们开始创建一个 JAX-RS 应用程序。
 

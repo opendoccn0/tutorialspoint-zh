@@ -1,6 +1,8 @@
-# Angular Google 图表 - 快速指南 Angular Google 图表 - 概述 Angular Google Charts - 环境设置 Angular Google Charts - 配置语法 Angular Google Charts - 面积图 Angular Google Charts - 条形图 Angular Google Charts - 气泡图 Angular Google Charts - 烛台图 Angular Google Charts - 柱形图 Angular Google Charts - 组合图表 Angular Google Charts - 直方图 Angular Google Charts - 折线图 Angular Google Charts - 地图图表 Angular Google Charts - 组织结构图 Angular Google Charts - 饼图 Angular Google Charts - 桑基图表 Angular Google Charts - 散点图 Angular Google Charts - 阶梯图表 Angular Google Charts - 表格图表 Angular Google Charts - 树形图
+# Angular Google 图表 - 快速指南
 
 * * *
+
+# Angular Google 图表 - 概述
 
 **Google Charts**是一个纯基于 JavaScript 的图表库，旨在通过添加交互式图表功能来增强 Web 应用程序。它支持多种图表。图表是在 Chrome、Firefox、Safari、Internet Explorer(IE) 等标准浏览器中使用 SVG 绘制的。在旧版 IE 6 中，VML 用于绘制图形。
 
@@ -56,6 +58,8 @@ Google Charts 库提供以下类型的图表：
 ## 执照
 
 Google Charts 是开源的，可以免费使用。点击链接 -[服务条款](https://developers.google.com/chart/terms#license)。
+
+# Angular Google Charts - 环境设置
 
 本教程将指导您如何准备开发环境以开始使用 Google Charts 和 Angular Framework。在本章中，我们将讨论 Angular 6 所需的环境设置。要安装 Angular 6，我们需要以下内容 -
 
@@ -119,6 +123,8 @@ imports: [
 ],
 
 ```
+
+# Angular Google Charts - 配置语法
 
 在本章中，我们将展示在 Angular 中使用 Google Chart API 绘制图表所需的配置。
 
@@ -259,6 +265,8 @@ export class AppComponent {
 
 ![基本饼图](img/01b0689bba3cdfbe90125c307ad8f834.png)
 
+# Angular Google Charts - 面积图
+
 面积图用于绘制基于面积的图表。在本节中，我们将讨论以下类型的基于区域的图表。
 
 | 先生编号 | 图表类型/描述 |
@@ -266,6 +274,8 @@ export class AppComponent {
 | 2 | [具有负值的区域](/angular_googlecharts/angular_googlecharts_area_negative.htm)面积图具有负值。 |
 | 3 | [堆叠面积](/angular_googlecharts/angular_googlecharts_area_stacked.htm)图表中的区域相互堆叠。 |
 | 4 | [缺失点的区域](/angular_googlecharts/angular_googlecharts_area_missing.htm)数据中缺少点的图表。 |
+
+# Angular Google Charts - 条形图
 
 条形图用于绘制基于条形的图表。在本节中，我们将讨论以下类型的基于条形图的图表。
 
@@ -275,17 +285,23 @@ export class AppComponent {
 | 3 | [堆叠条](/angular_googlecharts/angular_googlecharts_bar_stacked.htm)条形图相互堆叠。 |
 | 4 | [负条](/angular_googlecharts/angular_googlecharts_bar_negative.htm)带有负堆栈的条形图。 |
 
+# Angular Google Charts - 气泡图
+
 气泡图用于绘制基于气泡的图表。在本节中，我们将讨论以下类型的基于气泡​​的图表。
 
 | 先生编号 | 图表类型/描述 |
 | 1 | [基本气泡](/angular_googlecharts/angular_googlecharts_bubble_basic.htm)基本气泡图。 |
 | 2 | [带有数据标签的气泡图](/angular_googlecharts/angular_googlecharts_bubble_labels.htm)带有数据标签的气泡图。 |
 
+# Angular Google Charts - 烛台图
+
 烛台图用于显示开盘价和收盘价相对于价值差异的情况，通常用于表示股票。在本节中，我们将讨论以下类型的基于烛台的图表。
 
 | 先生编号 | 图表类型/描述 |
 | 1 | [基本烛台](/angular_googlecharts/angular_googlecharts_candlestick_basic.htm)基本蜡烛图。 |
 | 2 | [具有定制颜色的烛台](/angular_googlecharts/angular_googlecharts_candlestick_customized.htm)定制蜡烛图。 |
+
+# Angular Google Charts - 柱形图
 
 柱形图用于绘制基于柱形的图表。在本节中，我们将讨论以下类型的基于柱形图的图表。
 
@@ -294,6 +310,8 @@ export class AppComponent {
 | 2 | [分组柱形图](/angular_googlecharts/angular_googlecharts_column_grouped.htm)分组柱形图。 |
 | 3 | [堆积柱](/angular_googlecharts/angular_googlecharts_column_stacked.htm)柱形图的柱子相互堆叠。 |
 | 4 | [负堆积柱](/angular_googlecharts/angular_googlecharts_column_negative.htm)带有负堆栈的柱形图。 |
+
+# Angular Google Charts - 组合图表
 
 组合图表有助于将每个系列呈现为以下列表中的不同标记类型：折线图、面积图、条形图、烛台图和阶梯式面积图。要为系列分配默认标记类型，请使用 seriesType 属性。系列属性用于单独指定每个系列的属性。以下是显示差异的柱形图示例。
 
@@ -352,6 +370,8 @@ export class AppComponent {
 
 ![组合柱形图](img/723c52e4a3fd9fdb39e6fdbc6fa284b6.png)
 
+# Angular Google Charts - 直方图
+
 直方图是一种将数字数据分组到存储桶中的图表，并将存储桶显示为分段列。它们用于描述数据集的分布，即值落入范围的频率。Google Charts 会自动为您选择存储桶的数量。所有桶的宽度相等，高度与桶中数据点的数量成正比。直方图在其他方面与柱形图类似。在本节中，我们将讨论以下类型的基于直方图的图表。
 
 | 先生编号 | 图表类型/描述 |
@@ -359,6 +379,8 @@ export class AppComponent {
 | 2 | [控制颜色](/angular_googlecharts/angular_googlecharts_histogram_color.htm)直方图的自定义颜色。 |
 | 3 | [控制桶](/angular_googlecharts/angular_googlecharts_histogram_bucket.htm)定制的直方图桶。 |
 | 4 | [多系列](/angular_googlecharts/angular_googlecharts_histogram_multiple.htm)具有多个系列的直方图。 |
+
+# Angular Google Charts - 折线图
 
 折线图用于绘制基于折线的图表。在本节中，我们将讨论以下类型的基于折线的图表。
 
@@ -372,11 +394,15 @@ export class AppComponent {
 | 7 | [可定制的线条样式](/angular_googlecharts/angular_googlecharts_line_style.htm)具有自定义线条颜色的图表。 |
 | 8 | [带有曲线的折线图](/angular_googlecharts/angular_googlecharts_line_curve.htm)具有平滑曲线的图表。 |
 
+# Angular Google Charts - 地图图表
+
 Google 地图图表使用 Google 地图 API 来显示地图。数据值在地图上显示为标记。数据值可以是坐标（经纬度对）或实际地址。地图将相应缩放，以包含所有已识别的点。
 
 | 先生编号 | 图表类型/描述 |
 | 1 | [基本地图](/angular_googlecharts/angular_googlecharts_map_basic.htm)基本的谷歌地图。 |
 | 2 | [使用纬度/经度的地图](/angular_googlecharts/angular_googlecharts_map_latitude.htm)具有使用纬度和经度指定位置的地图。 |
+
+# Angular Google Charts - 组织结构图
 
 以下是组织结构图的示例。
 
@@ -430,6 +456,8 @@ export class AppComponent {
 
 ![组织结构图](img/5380e35684cb37026255aeb557a2c7c7.png)
 
+# Angular Google Charts - 饼图
+
 饼图用于绘制基于饼图的图表。在本节中，我们将讨论以下类型的基于饼图的图表。
 
 | 先生编号 | 图表类型/描述 |
@@ -438,12 +466,16 @@ export class AppComponent {
 | 3 | [3D 饼图](/angular_googlecharts/angular_googlecharts_pie_3d.htm)3D 饼图。 |
 | 4 | [带有分解切片的饼图](/angular_googlecharts/angular_googlecharts_pie_exploded.htm)带有分解切片的饼图。 |
 
+# Angular Google Charts - 桑基图表
+
 桑基图是一种可视化工具，用于描述从一组值到另一组值的流动。连接的对象称为节点，连接称为链接。Sankeys 用于显示两个域之间的多对多映射或通过一组阶段的多个路径之间的多对多映射。
 
 | 先生编号 | 图表类型/描述 |
 | 1 | [基本桑基图](/angular_googlecharts/angular_googlecharts_sankey_basic.htm)基本桑基图。 |
 | 2 | [多级桑基图](/angular_googlecharts/angular_googlecharts_sankey_multilevel.htm)多级桑基图。 |
 | 3 | [自定义桑基图](/angular_googlecharts/angular_googlecharts_sankey_customized.htm)定制桑基图。 |
+
+# Angular Google Charts - 散点图
 
 以下是散点图的示例。
 
@@ -495,11 +527,15 @@ export class AppComponent {
 
 ![散点图](img/3b7956d9b936967b90785cb9eb568f61.png)
 
+# Angular Google Charts - 阶梯图表
+
 阶梯面积图是基于阶梯的面积图。我们将讨论以下类型的阶梯面积图。
 
 | 先生编号 | 图表类型/描述 |
 | 1 | [基本阶梯图](/angular_googlecharts/angular_googlecharts_stepped_basic.htm)基本阶梯面积图。 |
 | 2 | [堆积阶梯图](/angular_googlecharts/angular_googlecharts_stepped_stacked.htm)堆积阶梯面积图。 |
+
+# Angular Google Charts - 表格图表
 
 表格图表有助于呈现可排序和分页的表格。可以使用格式字符串或直接插入 HTML 作为单元格值来设置表格单元格的格式。数值默认右对齐；布尔值显示为复选标记或十字标记。用户可以使用键盘或鼠标选择单行。列标题可用于排序。滚动期间标题行保持固定。该表触发与用户交互相对应的事件。
 
@@ -550,6 +586,8 @@ export class AppComponent {
 验证结果。
 
 ![表格图表](img/85dd0da47cb963fe52a4db598ad028e1.png)
+
+# Angular Google Charts - 树形图
 
 TreeMap 是数据树的可视化表示，其中每个节点可能有零个或多个子节点以及一个父节点（根除外）。每个节点都显示为一个矩形，可以根据我们分配的值调整大小和颜色。大小和颜色的值是相对于图中所有其他节点而言的。以下是树形图的示例。
 

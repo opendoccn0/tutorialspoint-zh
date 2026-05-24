@@ -1,4 +1,4 @@
-# Angular Google 图表教程 观众 先决条件
+# Angular Google 图表教程
 
 ![角度谷歌图表](img/7b47556232ac4f707a8a759f292b5296.png)
 
@@ -10,6 +10,10 @@
 
 **Angular**是一个 JavaScript 框架，用于使用 JavaScript、html 和 TypeScript（JavaScript 的超集）构建 Web 应用程序和应用程序。Angular 提供了动画、http 服务和材质的内置功能，而这些功能又具有自动完成、导航、工具栏、菜单等功能。代码是用 TypeScript 编写的，它会编译为 JavaScript 并在浏览器。
 
+# 观众
+
 本教程专为愿意通过简单易行的步骤将 Google Charts 集成到基于 Angular 的应用程序中的软件专业人员而设计。本教程将让您了解 Google Charts 和 Angular 概念，完成本教程后，您将达到中级专业知识水平，然后可以将自己提升到更高水平的专业知识。
+
+# 先决条件
 
 在继续本教程之前，您应该对 TypeScript/JavaScript、文本编辑器和程序执行等有基本的了解。因为我们将使用 Angular 开发基于 Web 的应用程序，所以如果您了解其他 Web 技术，例如 HTML、CSS 和 AJAX。

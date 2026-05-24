@@ -33,6 +33,6 @@
 +   [AWS - 简单工作流程服务](32_amazon_web_services_simple_workflow_service.md)
 +   [亚马逊网络服务 - WorkMail](33_amazon_web_services_workmail.md)
 +   [亚马逊网络服务资源](34.md)
-+   [亚马逊网络服务 - 快速指南 亚马逊网络服务 - 云计算 亚马逊网络服务 - 基本架构 AWS - 管理控制台 亚马逊网络服务 - 控制台移动应用程序 亚马逊网络服务 - 帐户 AWS - 弹性计算云 亚马逊网络服务 - 自动缩放 亚马逊网络服务 - WorkSpaces 亚马逊网络服务 - Lambda 亚马逊网络服务 - 虚拟私有云](35_amazon_web_services_quick_guide.md)
++   [亚马逊网络服务 - 快速指南](35_amazon_web_services_quick_guide.md)
 +   [亚马逊网络服务 - 有用的资源](36_amazon_web_services_useful_resources.md)
 +   [Discuss Amazon Web Services](37_amazon_web_services_discussion.md)
