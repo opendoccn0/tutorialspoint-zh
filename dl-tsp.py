@@ -8,11 +8,13 @@ import sys
 import subprocess as subp
 
 def get_tut_links():
+    st = int(sys.argv[1]) if len(sys.argv) > 1 else 0
     url = 'https://www.tutorialspoint.cn/'
     html = request_retry('GET', url).text
     rt = pq(html)
     links = []
-    for el in rt.find('.menu li a'):
+    for i, el in enumerate(rt.find('.menu li a')):
+        if i < st: continue
         el = pq(el)
         name = el.attr('href').split('/')[1]
         link = 'https://www.tutorialspoint.cn' + el.attr('href')
@@ -20,14 +22,12 @@ def get_tut_links():
     return links
 
 def get_toc(link, name):
-    st = int(sys.argv[1]) if len(sys.argv) > 1 else 0
     html = request_retry('GET', link).text
     rt = pq(html)
     toc = []
     el_links = rt.find('.toc li.heading, .toc li a')
     l = len(str(len(el_links)))
     for i, el in enumerate(el_links):
-        if i < st: continue
         el = pq(el)
         no = str(i).zfill(l)
         sub_link = el.attr('href')
