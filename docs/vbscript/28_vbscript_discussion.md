@@ -1,0 +1,7 @@
+# 讨论 VBScript
+
+* * *
+
+Microsoft VBScript (Visual Basic Sc​​ript) 是 Microsoft 开发的一种通用、轻量级、主动的脚本语言，以 Visual Basic 为模型。如今，VBScript 是 Quick Test Professional (QTP) 的主要脚本语言，它是一种测试自动化工具。本教程将教您如何在任何基于 Web 或自动化项目开发的日常生活中使用 VBScript。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df150ae644a69e48%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff106b3021408d1%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fvbscript%2Fvbscript_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df150ae644a69e48%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff106b3021408d1%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fvbscript%2Fvbscript_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
