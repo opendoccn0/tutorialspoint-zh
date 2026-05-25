@@ -1,0 +1,7 @@
+# 讨论电子电路
+
+* * *
+
+本教程解释了电子和通信中非常基本的电路。本教程中提到的电路大多与二极管的应用有关。[基础电子教程](https://www.tutorialspoint.com/basic_electronics/index.htm)中提到的组件在此处显示了它们的应用。本教程涵盖了几乎所有重要的**二极管电路。**
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df17754fb7d300f8%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3e90622f13fdf8%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Felectronic_circuits%2Felectronic_circuits_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df17754fb7d300f8%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3e90622f13fdf8%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Felectronic_circuits%2Felectronic_circuits_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
