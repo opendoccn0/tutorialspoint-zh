@@ -1,0 +1,7 @@
+# 讨论商务谈判技巧
+
+* * *
+
+谈判是两个或多个人之间以结果为导向的对话，以达成互利的结论。这一点可能有利于所有参与实体，或者只是一个参与方，其中一些，或者全部。谈判技巧侧重于为了个人或团体的利益或满足各种利益而解决分歧。在本教程中，我们将讨论完成成功的商业交易所需磨练的技能。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df87aa0437a02bc%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3d150a36da1c14%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fbusiness_negotiation_skills%2Fbusiness_negotiation_skills_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df87aa0437a02bc%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3d150a36da1c14%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fbusiness_negotiation_skills%2Fbusiness_negotiation_skills_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
