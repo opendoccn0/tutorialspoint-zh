@@ -1,0 +1,7 @@
+# 讨论 Xamarin
+
+* * *
+
+Xamarin 是一家位于旧金山的软件公司。它提供商业软件开发工具，允许用户使用 C# 语言和 .NET 框架开发 Android、iOS 和 Windows 应用程序。Xamarin 构建于 .NET Framework 之上。它允许人们创建可以轻松跨多个平台运行的应用程序。在本教程中，我们将解释如何使用 Xamarin 交付本机 iOS、Android 和 Windows 应用程序。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2bff1fb3d903e4%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3b9d9299ac1074%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fxamarin%2Fxamarin_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2bff1fb3d903e4%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3b9d9299ac1074%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fxamarin%2Fxamarin_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
