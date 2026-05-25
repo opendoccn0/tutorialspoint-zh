@@ -42,7 +42,8 @@ def get_toc(link, name):
             toc.append([name, 'https://www.tutorialspoint.cn' + el.attr('href')])
         else:
             toc.append([no, el.text().strip()])
-    toc[0][0] = 'README'
+    if toc:
+        toc[0][0] = 'README'
     return toc
 
 def get_page_html(link):
