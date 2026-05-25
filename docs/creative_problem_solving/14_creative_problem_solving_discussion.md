@@ -1,0 +1,7 @@
+# 讨论创造性地解决问题
+
+* * *
+
+创造力是当今企业的一个关键因素，任何对企业缺乏创造性洞察力的管理者都无法满足适应性日益增强的客户群的多种需求。在我们继续讨论之前，我们需要首先给“创造力”一词赋予正确的含义，然后解释“创造力”和“创新”之间的区别，因为它们是最容易互换使用且最容易被错误的术语。在本教程中，我们将详细讨论创造性解决问题的好处。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2ae8da5a79354c%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff16b12f963be768%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fcreative_problem_solving%2Fcreative_problem_solving_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2ae8da5a79354c%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff16b12f963be768%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fcreative_problem_solving%2Fcreative_problem_solving_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)

@@ -1,0 +1,7 @@
+# 讨论培养创造力
+
+* * *
+
+创造力与人们通常的感受不同，它并不完全是少数选定的人所具有的与生俱来的品质。确实，有些人天生就具有惊人的创造力，但事实上，创造力存在于每个人身上。有趣的是，创造力可以通过互动技术来学习、培养和实践。这就是为什么科学界希望将创造力作为教育过程的一部分进行教授，以便年轻人能够看到标准规范并提出不同的观点。在本教程中，我们将讨论创造力影响的所有领域以及如何在职业道路上培养创造力。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df6381a6ffcfcc%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff23cb33550ac09%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fdeveloping_creativity%2Fdeveloping_creativity_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df6381a6ffcfcc%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff23cb33550ac09%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fdeveloping_creativity%2Fdeveloping_creativity_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)

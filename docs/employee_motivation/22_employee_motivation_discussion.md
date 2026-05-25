@@ -1,0 +1,7 @@
+# 讨论员工动机
+
+* * *
+
+员工激励是激励员工采取行动以实现组织目标的Behave。积极主动的员工确实是任何组织的忠诚资产，他/她仍然致力于并对其职责和责任感兴趣，以帮助实现组织的目标。员工激励可用于指导员工的Behave和行动，以实现建设性的愿景或方向。科学家和研究人员发现，任何员工都可以受到激励，具体取决于他/她所处的职业和个人生活的哪个阶段。在本教程中，我们将讨论员工激励的各个方面以及如何将其理论应用于实践。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df1216aba3fed198%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff255cb9aadd0da%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Flocalhost%2Fcontrol_systems%2Fcontrol_systems_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df1216aba3fed198%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff255cb9aadd0da%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Flocalhost%2Fcontrol_systems%2Fcontrol_systems_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
