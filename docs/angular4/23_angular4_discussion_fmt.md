@@ -1,0 +1,7 @@
+# 讨论 Angular 4
+
+***
+
+Angular 4 是一个 JavaScript 框架，用于使用 JavaScript、html 和 TypeScript（JavaScript 的超集）构建 Web 应用程序和应用程序。Angular 提供了动画、http 服务和材质的内置功能，而这些功能又具有自动完成、导航、工具栏、菜单等功能。代码是用 TypeScript 编写的，它会编译为 JavaScript 并在浏览器。
+
+`https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df216c8d569e1%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3b6e43d221faa8%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fangular4%2Fangular4_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=`
