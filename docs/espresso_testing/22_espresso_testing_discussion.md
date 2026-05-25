@@ -1,0 +1,7 @@
+# 讨论Espresso测试
+
+* * *
+
+Espresso 是 Google 开发的开源 Android 用户界面 (UI) 测试框架。Espresso一词起源于意大利，意思是*咖啡*。Espresso 是一个简单、高效、灵活的测试框架。本教程将引导您了解 Espresso 框架的基础知识、如何在项目中设置 Espresso 框架、框架的工作流程以及使用简单的 Android 应用程序在测试环境中查找、自动化和断言用户界面组件。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df3d36e507d579b%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff25721a18d6670c%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fespresso_testing%2Fespresso_testing_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df3d36e507d579b%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff25721a18d6670c%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fespresso_testing%2Fespresso_testing_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
