@@ -1,0 +1,9 @@
+# 加法和减法事实族：工作表
+
+***
+
+欢迎来到Tutorialspoint.com的整数加法和减法部分。在此页面上，您将找到有关一位数到多位加法和减法的工作表，使用列加法、向前计数和向后计数技术。
+
+要练习数学技能，没有什么比解决工作表更有效的了。我们免费下载、可打印的工作表可帮助您练习数学概念，并提高您的分析和解决问题的能力。本教程中的每个主题都有3个工作表。
+
+[![](img/688ec9f99f1c7cbefed425e7f8f58567.png)](`/add_and_subtract_whole_numbers/pdf/fact_families_for_addition_and_subtraction_worksheet13_1.pdf` "加法和减法的事实族：工作表 13.1") [![](img/94b944fd1f560db4c38cd7eebdd41781.png)](`/add_and_subtract_whole_numbers/pdf/fact_families_for_addition_and_subtraction_worksheet13_2.pdf` "加法和减法的事实族：工作表 13.2") [![](img/06bacdd4671e81eb6ecfa3e3679e8075.png)](`/add_and_subtract_whole_numbers/pdf/fact_families_for_addition_and_subtraction_worksheet13_3.pdf` "加法和减法的事实族：工作表 13.3")
