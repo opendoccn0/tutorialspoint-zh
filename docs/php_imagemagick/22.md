@@ -1,0 +1,1 @@
+# PHP ImageMagick 有用资源
