@@ -1,0 +1,7 @@
+# 讨论 Windows Server 2012
+
+* * *
+
+Windows Server 2012 代号为 Windows Server 8 是微软在服务器管理方面最新版本的操作系统，但不是最后一个版本，即 Windows Server 2016。正式发布于 2012 年 8 月 1 日，截至 2012 年 8 月 1 日只是一个商业版本现在。Windows Server 2012 有四个版本：Foundation、Essentials、Standard 和 Datacenter。除了数据中心版本之外，它们都有自己的局限性，它也是最昂贵的版本。这是一个介绍性教程，解释了 Windows Server 2012 的所有基础知识。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df386ecb9478621%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3037807160971c%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fwindows_server_2012%2Fwindows_server_2012_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df386ecb9478621%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3037807160971c%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fwindows_server_2012%2Fwindows_server_2012_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
