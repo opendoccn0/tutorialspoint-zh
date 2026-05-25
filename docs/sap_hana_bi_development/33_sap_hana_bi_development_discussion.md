@@ -1,0 +1,7 @@
+# 讨论 SAP HANA BI 开发
+
+* * *
+
+SAP HANA 是一个内存数据库，它还在单个应用程序中提供 HANA 建模、数据配置和 BI 报告功能。SAP HANA 主要用作许多具有事务系统的组织的数据仓库。对于拥有大量历史数据的组织来说，BI 开发始终是一个挑战。SAP HANA 是一种内存数据库，读取数据的速度比传统系统快 100 万倍。本教程介绍如何将 SAP HANA 与 SAP BusinessObjects BI 工具结合使用。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df353c52b193b1b%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff34979939af6dc4%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fsap_hana_bi_development%2Fsap_hana_bi_development_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df353c52b193b1b%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff34979939af6dc4%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fsap_hana_bi_development%2Fsap_hana_bi_development_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
