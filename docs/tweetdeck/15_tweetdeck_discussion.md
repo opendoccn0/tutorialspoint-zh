@@ -1,0 +1,7 @@
+# 讨论 TweetDeck
+
+* * *
+
+这是关于 TweetDeck 的教程，TweetDeck 是一个适用于 Chrome、Mac OS 和 Web 的 Twitter 客户端。TweetDeck 是一款非常流行的 Twitter 客户端，并得到 Twitter 的官方支持。它提供了许多超越普通 Twitter 体验的高级功能，对于广泛使用 Twitter 的人来说是必备的。本教程重点介绍如何充分利用 TweetDeck 的潜力并探索其所有高级功能。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df3a35365d152d58%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff21073c1ab75e0c%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Ftweetdeck%2Ftweetdeck_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df3a35365d152d58%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff21073c1ab75e0c%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Ftweetdeck%2Ftweetdeck_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
