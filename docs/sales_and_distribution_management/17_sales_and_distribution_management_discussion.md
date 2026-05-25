@@ -1,0 +1,7 @@
+# 讨论销售和分销管理
+
+* * *
+
+销售管理是一门艺术，销售主管或销售人员帮助组织或个人实现其目标或利用他们的技能购买产品。这是一个简短的介绍性教程，解释了销售和分销管理中的功能。本教程还阐明了向销售人员分配任务所采用的策略及其绩效。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2f10864ce8f38%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff6c55487ce48ec%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fsales_and_distribution_management%2Fsales_and_distribution_management_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2f10864ce8f38%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff6c55487ce48ec%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fsales_and_distribution_management%2Fsales_and_distribution_management_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
