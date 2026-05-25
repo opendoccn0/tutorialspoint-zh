@@ -1,0 +1,7 @@
+# 讨论 Python Pyramid
+
+Pyramid 是一个用 Python 编写的开源、符合 WSGI 的 Web 框架。最初该项目名为 Pylons，但后来以新名称 Pyramid 发布。除了 Pyramid 之外，Pylons 项目还包含不同的 Web 应用程序技术，例如 Waitress（WSGI 服务器）、SubstanceD（基于 Pyramid 的应用程序服务器）、WebOb（WSGI 请求/响应库）等等。
+
+* * *
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfb2fb7aaef1278%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff15521e0518186%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fpython_pyramid%2Fpython_pyramid_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfb2fb7aaef1278%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff15521e0518186%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fpython_pyramid%2Fpython_pyramid_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
