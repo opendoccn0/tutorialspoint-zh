@@ -1,0 +1,7 @@
+# 讨论 Spring MVC
+
+* * *
+
+Spring MVC 框架是一个开源 Java 平台，它提供全面的基础设施支持，可以非常轻松、快速地开发健壮的基于 Java 的 Web 应用程序。Spring Framework 最初由 Rod Johnson 编写，于 2003 年 6 月首次在 Apache 2.0 许可下发布。本教程基于 2015 年 3 月发布的 Spring Framework Version 4.1.6 编写
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df8a8d542ceab%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff26f2e330be535c%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fspringmvc%2Fspringmvc_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df8a8d542ceab%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff26f2e330be535c%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fspringmvc%2Fspringmvc_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
