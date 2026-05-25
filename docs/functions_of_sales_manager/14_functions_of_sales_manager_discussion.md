@@ -1,0 +1,7 @@
+# 讨论销售经理的职能
+
+* * *
+
+如果我们按照世界上最好的心理学家的报告来看，根据环境改变Behave的人总是会表现出与周围环境一致的Behave。不过，它主要适用于销售经理，因为他需要与所有类型的客户或利益相关者进行持续的沟通。他与销售团队、助理经理、管理层、客户和组织的其他部门进行沟通，因此他是组织中一些最重要职能部门的联系人。在本教程中，我们将详细讨论销售经理的关键角色和职责，以及如何处理它们以促进公司的发展。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2329f857e8161%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff2dff9ace4beda%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Ffunctions_of_sales_manager%2Ffunctions_of_sales_manager_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2329f857e8161%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff2dff9ace4beda%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Ffunctions_of_sales_manager%2Ffunctions_of_sales_manager_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
