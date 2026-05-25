@@ -1,0 +1,157 @@
+# Servlet - 编写过滤器
+
+* * *
+
+Servlet 过滤器是 Java 类，可在 Servlet 编程中用于以下目的 -
+
+*   在客户端访问后端资源之前拦截来自客户端的请求。
+
+*   在将来自服务器的响应发送回客户端之前对其进行操作。
+
+规格建议有各种类型的过滤器 -
+
+*   身份验证过滤器。
+*   数据压缩过滤器。
+*   加密过滤器。
+*   触发资源访问事件的过滤器。
+*   图像转换过滤器。
+*   记录和审核过滤器。
+*   MIME 类型链式过滤器。
+*   标记化过滤器。
+*   转换 XML 内容的 XSL/T 过滤器。
+
+过滤器部署在部署描述符文件**web.xml**中，然后映射到应用程序部署描述符中的 servlet 名称或 URL 模式。
+
+当 Web 容器启动您的 Web 应用程序时，它会创建您在部署描述符中声明的每个过滤器的实例。过滤器按照在部署描述符中声明的顺序执行。
+
+## Servlet 过滤方法
+
+过滤器只是一个实现 javax.servlet.Filter 接口的 Java 类。javax.servlet.Filter 接口定义了三个方法 -
+
+| 先生。 | 方法及说明 |
+| 1 | **公共无效doFilter（ServletRequest，ServletResponse，FilterChain）**每次由于客户端请求链末端的资源而导致请求/响应对通过链时，容器都会调用此方法。 |
+| 2 | **公共无效初始化（FilterConfig过滤器配置）**Web 容器调用此方法来向过滤器指示它正在投入使用。 |
+| 3 | **公共无效销毁（）**Web 容器调用此方法来向过滤器指示它正在停止服务。 |
+
+## Servlet 过滤器 - 示例
+
+以下是 Servlet 过滤器示例，它将打印客户端 IP 地址和当前日期时间。这个示例将使您对 Servlet Filter 有了基本的了解，但是您可以使用相同的概念编写更复杂的过滤器应用程序 -
+
+```
+// Import required java libraries
+import java.io.*;
+import javax.servlet.*;
+import javax.servlet.http.*;
+import java.util.*;
+
+// Implements Filter class
+public class LogFilter implements Filter  {
+   public void  init(FilterConfig config) throws ServletException {
+
+      // Get init parameter 
+      String testParam = config.getInitParameter("test-param"); 
+
+      //Print the init parameter 
+      System.out.println("Test Param: " + testParam); 
+   }
+
+   public void  doFilter(ServletRequest request, ServletResponse response,
+      FilterChain chain) throws java.io.IOException, ServletException {
+
+      // Get the IP address of client machine.
+      String ipAddress = request.getRemoteAddr();
+
+      // Log the IP address and current timestamp.
+      System.out.println("IP "+ ipAddress + ", Time " + new Date().toString());
+
+      // Pass request back down the filter chain
+      chain.doFilter(request,response);
+   }
+
+   public void destroy( ) {
+      /* Called before the Filter instance is removed from service by the web container*/
+   }
+}
+
+```
+
+按照常规方式编译**LogFilter.java**并将类文件放入 <Tomcat-installationdirectory>/webapps/ROOT/WEB-INF/classes
+
+## Web.xml 中的 Servlet 过滤器映射
+
+定义过滤器然后映射到 URL 或 Servlet，与定义 Servlet 然后映射到 URL 模式的方式非常相似。**在部署描述符文件web.xml**中为过滤器标记创建以下条目
+
+ **```
+<filter>
+   <filter-name>LogFilter</filter-name>
+   <filter-class>LogFilter</filter-class>
+   <init-param>
+      <param-name>test-param</param-name>
+      <param-value>Initialization Paramter</param-value>
+   </init-param>
+</filter>
+
+<filter-mapping>
+   <filter-name>LogFilter</filter-name>
+   <url-pattern>/*</url-pattern>
+</filter-mapping>
+
+```
+
+上面的过滤器将应用于所有 servlet，因为我们在配置中指定了**/* 。**如果您只想对少数 servlet 应用过滤器，则可以指定特定的 servlet 路径。
+
+现在尝试以通常的方式调用任何 servlet，您将在 Web 服务器日志中看到生成的日志。您可以使用 Log4J 记录器将上述日志记录在单独的文件中。
+
+## 使用多个过滤器
+
+您的 Web 应用程序可能会为特定目的定义多个不同的过滤器。考虑一下，您定义了两个过滤器*AuthenFilter*和*LogFilter*。其余过程将保持如上所述，除非您需要创建一个不同的映射，如下所述 -
+
+```
+<filter>
+   <filter-name>LogFilter</filter-name>
+   <filter-class>LogFilter</filter-class>
+   <init-param>
+      <param-name>test-param</param-name>
+      <param-value>Initialization Paramter</param-value>
+   </init-param>
+</filter>
+
+<filter>
+   <filter-name>AuthenFilter</filter-name>
+   <filter-class>AuthenFilter</filter-class>
+   <init-param>
+      <param-name>test-param</param-name>
+      <param-value>Initialization Paramter</param-value>
+   </init-param>
+</filter>
+
+<filter-mapping>
+   <filter-name>LogFilter</filter-name>
+   <url-pattern>/*</url-pattern>
+</filter-mapping>
+
+<filter-mapping>
+   <filter-name>AuthenFilter</filter-name>
+   <url-pattern>/*</url-pattern>
+</filter-mapping>
+
+```
+
+## 过滤器应用顺序
+
+web.xml 中过滤器映射元素的顺序决定了 Web 容器将过滤器应用到 servlet 的顺序。要反转过滤器的顺序，只需反转 web.xml 文件中的过滤器映射元素即可。
+
+例如，上面的示例将首先应用 LogFilter，然后将 AuthenFilter 应用于任何 servlet，但以下示例将颠倒顺序 -
+
+```
+<filter-mapping>
+   <filter-name>AuthenFilter</filter-name>
+   <url-pattern>/*</url-pattern>
+</filter-mapping>
+
+<filter-mapping>
+   <filter-name>LogFilter</filter-name>
+   <url-pattern>/*</url-pattern>
+</filter-mapping>
+
+```**
