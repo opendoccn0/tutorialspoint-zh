@@ -1,0 +1,7 @@
+# 讨论组织设计
+
+* * *
+
+组织设计是一种识别系统中的执行方面和责任的顺序方法，以便可以根据公司当前目标的需求以及实施新的业务变更来重新调整它们。组织设计更注重改善工作场所的技术和人际方面。实施高效的组织设计可以打造更高效的组织、更专注的员工队伍以及更高生产力的工作场所。在本教程中，我们将详细讨论组织设计的优势以及它如何使公司更加高效和富有成效。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfbde7a44844054%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ffe0cc6b0e3b28%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Forganizational_design%2Forganizational_design_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfbde7a44844054%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ffe0cc6b0e3b28%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Forganizational_design%2Forganizational_design_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
