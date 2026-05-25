@@ -1,0 +1,7 @@
+# 讨论 Excel 图表
+
+* * *
+
+图表是您可以在 Excel 中使用的一种以图形方式传达数据的工具。图表可以让您的受众看到数字背后的含义，并且可以更轻松地显示比较和趋势。在本教程中，您将学习如何插入图表并修改它们，以便它们有效地传达信息。Excel 的 12 种图表类型中的每一种都具有不同的功能，使它们更适合特定任务。将图表与其正确的数据样式配对将使信息更易于理解，从而增强小型企业内部的沟通。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df24cb55135adc1c%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff14e043c5d43ac%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fexcel_charts%2Fexcel_charts_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df24cb55135adc1c%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff14e043c5d43ac%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fexcel_charts%2Fexcel_charts_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
