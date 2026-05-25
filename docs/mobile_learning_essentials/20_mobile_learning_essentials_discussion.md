@@ -1,0 +1,7 @@
+# 讨论移动学习要点
+
+* * *
+
+当我们说移动学习技术时，它通常是一个笼统的术语，还包括其他手持设备，如 MP3 播放器、移动电话、智能手机、平板电脑和平板手机（也可以用作呼叫设备的平板电脑）。移动学习最注重的特点是为学习者提供了时间和地点的灵活性。必须根据学习者的轻松程度和方便程度提供内容供访问。在本教程中，我们将详细讨论移动学习的好处以及它如何帮助各种教育机构扩展其多样化的服务。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df20e6feccd51ba%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff30c5a39dc20b28%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fmobile_learning_essentials%2Fmobile_learning_essentials_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df20e6feccd51ba%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff30c5a39dc20b28%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fmobile_learning_essentials%2Fmobile_learning_essentials_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
