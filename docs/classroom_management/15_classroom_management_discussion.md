@@ -1,0 +1,7 @@
+# 讨论课堂管理
+
+* * *
+
+一群人在教师的指导下聚集在一起学习共同的主题或主题，称为班级。接受指示的人称为学生或学生，进行指示的地方称为教室。确保课堂上积极的学习环境，使教学顺利、成功地进行，称为课堂管理。在本教程中，我们将详细讨论教师应如何成功地管理班级和学生以实现学习目标。我们还将讨论如何在课堂场景中应用 SWOT 分析和 Kaizen 等标准实践。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df39c8f3fafa32f%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff7a8221f0d9f4c%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fclassroom_management%2Fclassroom_management_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df39c8f3fafa32f%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff7a8221f0d9f4c%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fclassroom_management%2Fclassroom_management_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
