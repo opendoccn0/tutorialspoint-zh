@@ -1,0 +1,7 @@
+# 讨论工作场所的代沟
+
+* * *
+
+一代通常是一个可识别的群体，其中包括基于年龄和位置的成员，也基于关键发展阶段（长达 5 到 7 年）的任何重要生活事件**。**根据员工所属的世代，可以正确地假设他对几个核心能力领域的功能和态度。在本教程中，我们将详细讨论四代美国工人及其相似点、差异及其含义。我们还将讨论不同代人如何应对不同的组织机制和工作场所情况。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df11e8e57c1b1ce4%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff120537afc63ccc%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fgeneration_gap_at_workplace%2Fgeneration_gap_at_workplace_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df11e8e57c1b1ce4%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff120537afc63ccc%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fgeneration_gap_at_workplace%2Fgeneration_gap_at_workplace_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
