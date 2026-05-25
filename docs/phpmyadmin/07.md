@@ -1,0 +1,1 @@
+# phpMyAdmin 部分
