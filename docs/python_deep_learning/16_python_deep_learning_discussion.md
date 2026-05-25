@@ -1,0 +1,7 @@
+# 讨论 Python 深度学习
+
+* * *
+
+Python 是一种通用高级编程语言，广泛用于数据科学和生成深度学习算法。这个简短的教程介绍了 Python 及其库，如 Numpy、Scipy、Pandas、Matplotlib；Theano、TensorFlow、Keras 等框架。本教程解释了如何应用不同的库和框架来解决复杂的现实问题。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfa8b60a3594ca8%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff2177f8e6d9fbd8%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fpython_deep_learning%2Fpython_deep_learning_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfa8b60a3594ca8%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff2177f8e6d9fbd8%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fpython_deep_learning%2Fpython_deep_learning_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
