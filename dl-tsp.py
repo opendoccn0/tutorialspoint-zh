@@ -1,3 +1,4 @@
+from concurrent.futures import ThreadPoolExecutor
 from BookerDownloadTool.util import request_retry
 from pyquery import PyQuery as pq
 from EpubCrawler.img import process_img
@@ -58,12 +59,7 @@ def get_page_html(link):
         content = rt.find('#mainContent').html()
         return f'<html><body><h1>{title}</h1>\n{content}</body></html>'
 
-def main():
-    out_dir = './docs'
-    os.makedirs(out_dir, exist_ok=True)
-
-    links = get_tut_links()
-    for n, l in links:
+def tr_dl_tut(n, l, out_dir):
         print(n)
         pj_dir = path.join(out_dir, n)
         # if path.isdir(pj_dir):
@@ -85,6 +81,23 @@ def main():
             for iname, img in imgs.items():
                 iname = path.join(img_dir, iname)
                 open(iname, 'wb').write(img)
-        subp.run(['md-tool', 'summary', pj_dir], shell=True)
+        if not path.isfile(path.join(pj_dir, 'SUMMARY.md')):
+            subp.run(['md-tool', 'summary', pj_dir], shell=True)
+
+def main():
+    out_dir = './docs'
+    os.makedirs(out_dir, exist_ok=True)
+    nthreads = int(sys.argv[2]) if len(sys.argv) > 2 else 8
+    links = get_tut_links()
+    pool = ThreadPoolExecutor(nthreads)
+    hdls = []
+    for n, l in links:
+        h = pool.submit(tr_dl_tut, n, l, out_dir)
+        hdls.append(h)
+        if len(hdls) > nthreads:
+            for h in hdls: h.result()
+            hdls = []
+    for h in hdls: h.result()
+    hdls = []
 
 if __name__ == '__main__': main()
