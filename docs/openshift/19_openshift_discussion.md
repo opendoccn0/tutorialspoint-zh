@@ -1,0 +1,7 @@
+# 讨论 OpenShift
+
+* * *
+
+OpenShift 是 Red Hat 开发的云开发平台即服务 (PaaS)。它是一个开源开发平台，使开发人员能够在云基础设施上开发和部署他们的应用程序。这对于开发云服务非常有帮助。本教程将帮助您了解 OpenShift 以及如何在现有基础设施中使用它。本教程中使用的所有示例和代码片段都是经过测试的工作代码，只需更改当前定义的名称和变量即可在任何 OpenShift 设置中使用。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dff3b7ee6b33e3c%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff25ccc77b5c82c4%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fopenshift%2Fopenshift_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dff3b7ee6b33e3c%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff25ccc77b5c82c4%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fopenshift%2Fopenshift_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
