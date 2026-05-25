@@ -1,0 +1,7 @@
+# 讨论池
+
+* * *
+
+台球是一种台球运动。它也被称为**口袋台球**或**台球**。**台球与斯诺克**和**台球**等其他游戏有很多相似之处。在本教程中，我们将介绍台球的各个方面，例如其规则、设备和比赛方法。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df258dc5adc8d0a4%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ffd66fcd4041c8%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fpool%2Fpool_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df258dc5adc8d0a4%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ffd66fcd4041c8%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fpool%2Fpool_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
