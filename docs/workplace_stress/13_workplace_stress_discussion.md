@@ -1,0 +1,7 @@
+# 讨论工作压力
+
+* * *
+
+我们都会面临这样的情况：我们压力很大，感觉非常不平衡，以至于我们往往会忽视所有我们知道重要的任务，因为我们无法管理任何一件事。这些问题背后的原因是工作压力。职业人士将这种压力带回到他们的家庭生活中，并开始影响他们与家人和朋友的Behave。本教程解释了积极和消极压力对我们所有人生活的影响。简单的技巧是最大化积极压力并减少消极压力。本教程提供了三种不同的选项来应对任何压力情况，以及个人技能工具箱，如例程、放松技巧和压力日志系统。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df10315bc241f03%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff13712fc11c036%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fworkplace_stress%2Fworkplace_stress_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df10315bc241f03%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff13712fc11c036%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fworkplace_stress%2Fworkplace_stress_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
