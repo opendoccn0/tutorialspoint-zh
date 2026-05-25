@@ -1,0 +1,7 @@
+# 讨论工作场所多元化
+
+* * *
+
+工作场所多元化是指接受每个人都是独特的这一事实，并尊重他们的独特性可能是由于他们的种族、性别、年龄、阶级、身体能力和宗教倾向。人们还认识到这些独特的人有许多共同的特征，有助于他们在执行共同任务时与他人合作。本教程的目的是向读者介绍工作场所多元化的概念，并提高他们对多元化管理的认识。本教程还深入介绍了大型组织如何实现工作场所多样性并从中获得成功和认可。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df245b746167c8b4%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3bc3beb9e65174%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fworkplace_diversity%2Fworkplace_diversity_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df245b746167c8b4%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3bc3beb9e65174%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fworkplace_diversity%2Fworkplace_diversity_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
