@@ -1,0 +1,7 @@
+# 讨论 YouTube 营销
+
+* * *
+
+YouTube 于 2005 年 5 月推出，让数十亿人可以发现、观看和分享原创视频。YouTube 为全球各地的人们提供了一个联系、告知和激励他人的论坛，并充当了大大小小的原创内容创作者和广告商的分发平台。本教程旨在让读者了解如何将 YouTube 用作营销工具。它解释了如何创建视频来宣传您的业务并提高人们对您提供的产品和服务的认识。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df29da5ff9eb3218%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff1a9372bbfff338%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fyoutube_marketing%2Fyoutube_marketing_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df29da5ff9eb3218%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff1a9372bbfff338%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fyoutube_marketing%2Fyoutube_marketing_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
