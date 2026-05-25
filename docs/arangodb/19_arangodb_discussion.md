@@ -1,0 +1,7 @@
+# 讨论 ArangoDB
+
+* * *
+
+显然，世界的联系变得越来越紧密。在不久的将来的某个时候，您的厨房酒吧很可能能够推荐您最喜欢的威士忌品牌！这些推荐信息可能来自零售商，也可能来自社交网络上的朋友推荐；不管是什么，如果您喜欢这些建议，您将能够看到使用图形数据库的好处。本教程解释了 ArangoDB 的各个方面，它是图数据库领域的主要竞争者。从ArangoDB的基础知识开始，重点介绍ArangoDB的安装和基本概念，逐步转向CRUD操作和AQL等高级主题。本教程的最后几章将帮助您了解如何将 ArangoDB 部署为单个实例和/或使用 Docker。
+
+ [https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfea20633c99d88%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff13d454d49e9a48%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Farangodb%2Farangodb_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfea20633c99d88%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff13d454d49e9a48%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Farangodb%2Farangodb_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
