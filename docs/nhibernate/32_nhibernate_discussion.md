@@ -1,0 +1,7 @@
+# 讨论 NHibernate
+
+* * *
+
+NHibernate 是一个针对 .NET 框架积极开发的、功能齐全的开源对象关系映射器。它被用于数千个成功的项目。它构建在 ADO.NET 之上，当前版本是 NHibernate 4.0.4。本教程将让您了解如何开始使用 NHibernate。主要目标是，完成本教程后，您将更好地了解 NHibernate 是什么以及为什么需要 NHibernate，当然还了解如何将 NHibernate 添加到您的项目中。
+
+ [https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df11209487ede88%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ffd2e6f763124f%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fnhibernate%2Fnhibernate_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df11209487ede88%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ffd2e6f763124f%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fnhibernate%2Fnhibernate_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
