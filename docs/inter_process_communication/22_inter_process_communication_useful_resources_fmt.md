@@ -1,0 +1,59 @@
+# 进程间通信 - 资源
+
+以下资源包含有关进程间通信的其他信息。请使用它们来获得有关此主题的更深入的知识。
+
+## 有用的视频课程
+
+#### [沟通](https://www.tutorialspoint.com/communication/index.asp)
+
+![沟通](img/9bbe90368db66978a09f9b9a0cf01779.png)
+
+27 讲座 *5.5小时*
+
+讲师：[普拉迪普·克谢特拉帕尔先生](https://www.tutorialspoint.com/profile/Mr-Pradeep-Kshetrapal)
+[更多详情](https://www.tutorialspoint.com/communication/index.asp)
+
+#### [以沟通取胜](https://www.tutorialspoint.com/winning-with-communication/index.asp)
+
+![以沟通取胜](img/e0f099fcd9a8399ea8893f16db4505b8.png)
+
+14 讲座 *2小时*
+
+讲师：[Paul Cline 教授，教育学博士](https://www.tutorialspoint.com/profile/prof_paul_cline_ed_d)
+[更多详情](https://www.tutorialspoint.com/winning-with-communication/index.asp)
+
+#### [沟通大师班](https://www.tutorialspoint.com/communication-masterclass/index.asp)
+
+![沟通大师班](img/d3000391cc4ddcd093af1178dc492054.png)
+
+39 讲座 *2小时*
+
+讲师：[达维达·申斯基](https://www.tutorialspoint.com/profile/davida_shensky)
+[更多详情](https://www.tutorialspoint.com/communication-masterclass/index.asp)
+
+#### [数据通信基础知识](https://www.tutorialspoint.com/data-communication-fundamentals/index.asp)
+
+![数据通信基础知识](img/1dbe9f0135538f99c4463a41a85e0d47.png)
+
+13 讲座 *1小时*
+
+讲师：[电信全球公司](https://www.tutorialspoint.com/profile/telcoma_global)
+[更多详情](https://www.tutorialspoint.com/data-communication-fundamentals/index.asp)
+
+#### [服务营销传播](https://www.tutorialspoint.com/service-marketing-communication/index.asp)
+
+![服务营销传播](img/b48f2888f393d3140fb7ec3cf05c5b19.png)
+
+17 讲座 *59分钟*
+
+讲师：[管理学习指南](https://www.tutorialspoint.com/profile/management_study_guide)
+[更多详情](https://www.tutorialspoint.com/service-marketing-communication/index.asp)
+
+#### [远程团队的沟通](https://www.tutorialspoint.com/communication-for-remote-teams/index.asp)
+
+![远程团队的沟通](img/59863c666f0caa38a8bd6aa491426680.png)
+
+8 场讲座 *1.5小时*
+
+讲师：[远程咨询](https://www.tutorialspoint.com/profile/remotor-consulting)
+[更多详情](https://www.tutorialspoint.com/communication-for-remote-teams/index.asp)
