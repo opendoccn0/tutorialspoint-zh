@@ -1,0 +1,18 @@
+## 员工监督教程目录
+
++   [员工监督教程](README.md)
++   [员工监督教程](01_index.md)
++   [员工监督 - 简介](02_employee_supervision_introduction.md)
++   [身体特征和困难Behave](03_physical_characteristics_difficult_behavior.md)
++   [大脑优势和学习方式](04_brain_dominance_learning_styles.md)
++   [不同的学习方式](05_employee_supervision_different_learning_styles.md)
++   [感受如何影响Behave](06_how_feelings_contribute_towards_behaviour.md)
++   [员工监督 - 案例研究](07_employee_supervision_case_studies.md)
++   [员工监督 - 员工概况](08_employee_supervision_profiling_employees.md)
++   [性格类型工作表](09_employee_supervision_personality_type_worksheet.md)
++   [如何应对不同性格的人？](10_how_to_deal_with_different_personalities.md)
++   [鼓励Behave改变](11_employee_supervision_encouraging_behavioral_change.md)
++   [员工监督资源](12.md)
++   [员工监督 - 快速指南](13_employee_supervision_quick_guide.md)
++   [员工监督 - 有用的资源](14_employee_supervision_useful_resources.md)
++   [讨论员工监督](15_employee_supervision_discussion.md)
