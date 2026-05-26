@@ -1,0 +1,7 @@
+# 讨论山地自行车
+
+***
+
+山地自行车是一项赛车运动，玩家必须骑着专门设计的自行车越野。游戏区域可以是任何地方，如山地、沙漠、田野等。这项运动需要体能、额外的核心以及上半身的力量、敏捷性和良好的自行车骑行技巧。比赛时间可能从几个小时到 2-3 天不等，这可能会让玩家精疲力尽。由于越野赛道确保比赛在远离文明的地方进行，因此自行车手必须具有强烈的自力更生和耐力的道德。
+
+[https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df226e2ab0749f74%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff34cec24dd4e098%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fmountain_biking%2Fmountain_biking_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df226e2ab0749f74%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff34cec24dd4e098%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fmountain_biking%2Fmountain_biking_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
