@@ -1,0 +1,15 @@
+## 文档导航
+
+-   [中层管理人员教程](README.md)
+-   [中层管理人员教程](01_index.md)
+-   [中层管理人员 - 简介](02_mid_level_managers_introduction.md)
+-   [中层管理人员 - 团队的演变](03_mid_level_managers_evolution_of_a_team.md)
+-   [中层管理人员 - 团队的各个方面](04_mid_level_managers_aspects_of_a_team.md)
+-   [中层管理人员 - 团队握手](05_mid_level_managers_a_team_handshake.md)
+-   [中层管理人员 - 跨职能团队](06_mid_level_managers_cross_functional_team.md)
+-   [中层管理人员 - 类型](07_mid_level_managers_types.md)
+-   [彰显领导力](08_mid_level_managers_pronouncing_leadership.md)
+-   [中层管理人员资源](09.md)
+-   [中层管理人员 - 快速指南](10_mid_level_managers_quick_guide.md)
+-   [中层管理人员 - 有用的资源](11_mid_level_managers_useful_resources.md)
+-   [讨论中层管理人员](12_mid_level_managers_discussion.md)
