@@ -1,0 +1,1 @@
+# PhoneGap Useful Resources
