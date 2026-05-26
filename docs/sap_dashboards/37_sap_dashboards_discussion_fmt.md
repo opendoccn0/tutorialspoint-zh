@@ -1,0 +1,7 @@
+# 讨论 SAP 仪表板
+
+* * *
+
+`SAP Dashboard` 是 `SAP Business Objects` 数据可视化工具，用于从不同数据源创建交互式仪表板。`Dashboard` 允许 BI 开发人员从几乎任何数据源创建自定义仪表板，以满足组织中的业务需求。您可以将仪表板导出为 PDF、PPT 等。这是一个基础教程，涵盖 `SAP Dashboards` 的基础知识以及如何处理其各种组件和子组件。
+
+[https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df107c07c4d490e4%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff1c19924615da2c%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fsap_dashboards%2Fsap_dashboards_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df107c07c4d490e4%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff1c19924615da2c%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fsap_dashboards%2Fsap_dashboards_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
