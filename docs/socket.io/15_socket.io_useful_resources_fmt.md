@@ -1,0 +1,30 @@
+# Socket.IO - 有用的资源
+
+以下资源包含有关 Socket.IO 的其他信息。请使用它们来获得有关此主题的更深入的知识。
+
+## Python编程认证
+[![Python编程认证](img/0b73c83c68701bcd69ed0c459e08beb1.png "Python编程认证")](https://www.tutorialspoint.com/prime-pack/complete-python-prime-pack/index.asp)
+
+最受欢迎
+* 9 门课程
+* 2本电子书
+
+教程点 | 更多详情
+
+## 人工智能和机器学习认证
+[![人工智能和机器学习认证](img/5cbe861e18b9d580c973788c9c71696d.png "人工智能和机器学习认证")](https://www.tutorialspoint.com/prime-pack/artificial-intelligence-and-machine-learning-certification/index.asp)
+
+最受欢迎
+* 7 门课程
+* 1 电子书
+
+教程点 | 更多详情
+
+## 2023 年 Java 认证
+[![2023 年 Java 认证](img/9227e237d32e81c94ee7cad7e8c17ce9.png "2023 年 Java 认证")](https://www.tutorialspoint.com/prime-pack/java-prime-pack/index.asp)
+
+畅销书
+* 9 门课程
+* 2本电子书
+
+教程点 | 更多详情
