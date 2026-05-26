@@ -1,0 +1,7 @@
+# 讨论建模与仿真
+
+---
+
+在建模与仿真中，建模是表示模型的过程，包括其构造和工作。该模型类似于真实的系统，可以帮助分析人员预测系统更改的影响。系统仿真是模型在时间或空间上的运行，有助于分析现有或拟建系统的性能。在本教程中，我们将讨论建模与仿真的概念和分类、其架构、应用领域以及其他关键思想。
+
+[https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfa642e55e5a828%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff11cdbb84e71328%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fmodelling_and_simulation%2Fmodelling_and_simulation_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Dfa642e55e5a828%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff11cdbb84e71328%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fmodelling_and_simulation%2Fmodelling_and_simulation_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
