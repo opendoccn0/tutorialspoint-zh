@@ -1,0 +1,7 @@
+# 讨论 Google+
+
+***
+
+Google+ 自 2011 年推出以来，一直是与志趣相投的人联系的潜在重要社交平台。它已经不仅仅是一个分享帖子和照片的互动平台，现在还积极用于商业营销和品牌知名度。本教程介绍了如何将 Google+ 用于个人和商业目的。为了方便起见，我们使用简单的步骤和屏幕截图解释了如何建立社区、添加圈子和分享想法。本教程还解释了如何将 Google+ 帐户与其他社交网络连接起来，以帮助增加我们网站/页面的流量，从而带来成功的商机。
+
+[https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df14709e0a96a58%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff225764f4e3d58%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fgoogle_plus%2Fgoogle_plus_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df14709e0a96a58%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff225764f4e3d58%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fgoogle_plus%2Fgoogle_plus_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
