@@ -1,0 +1,7 @@
+# 讨论 MicroStrategy
+
+---
+
+MicroStrategy 是一款商业智能软件，提供广泛的数据分析功能。作为一套应用程序，它提供数据发现、高级分析、数据可视化、嵌入式 BI 以及带状报告和报表。它可以连接到数据仓库、关系系统、平面文件、Web 服务和许多其他类型的源来提取数据进行分析。高度格式化的报告、即席查询、阈值和警报以及自动报告分发等功能使 MicroStrategy 成为 BI 软件领域的行业领导者。它被 Gartner 魔力象限评为有远见的企业。
+
+[https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df6d60ead2f7768%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff16d473e77aafec%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fmicrostrategy%2Fmicrostrategy_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df6d60ead2f7768%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff16d473e77aafec%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fmicrostrategy%2Fmicrostrategy_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
