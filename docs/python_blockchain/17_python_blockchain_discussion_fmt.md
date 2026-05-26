@@ -1,0 +1,7 @@
+# 讨论 Python 区块链
+
+---
+
+区块链是当前主导软件开发趋势的热门话题。区块链的开发和设计涉及三个主要部分：客户端、矿工和区块链。本教程旨在让您清楚地了解构建自己的区块链的过程。
+
+[`https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2eef65797e52bc%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3291572bf191fc%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fpython_blockchain%2Fpython_blockchain_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=`](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2eef65797e52bc%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3291572bf191fc%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fpython_blockchain%2Fpython_blockchain_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
