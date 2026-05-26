@@ -1,0 +1,18 @@
+# 车间管理教程目录
+
++   [车间管理教程](README.md)
++   [车间管理教程](01_index.md)
++   [车间管理 - 简介](02_shop_floor_management_introduction.md)
++   [车间管理 - 生产类型](03_shop_floor_management_types_of_productions.md)
++   [车间管理 - 布局](04_shop_floor_management_layout.md)
++   [车间管理 - 流程](05_shop_floor_management_process_flow.md)
++   [车间管理 - 设置](06_shop_floor_management_setup.md)
++   [车间管理 - 控制](07_shop_floor_management_control.md)
++   [车间管理 - 沟通](08_shop_floor_management_communication.md)
++   [车间管理 - 组织](09_shop_floor_management_organization.md)
++   [车间管理 - 安全](10_shop_floor_management_safety.md)
++   [车间管理 - IT 与自动化](11_shop_floor_management_it_and_automation.md)
++   [车间管理有用资源](12.md)
++   [车间管理 - 快速指南](13_shop_floor_management_quick_guide.md)
++   [车间管理 - 有用的资源](14_shop_floor_management_useful_resources.md)
++   [讨论车间管理](15_shop_floor_management_discussion.md)
