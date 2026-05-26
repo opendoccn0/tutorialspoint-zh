@@ -1,0 +1,3 @@
+# Discuss Python Web Development Libraries
+
+Python provides multiple frameworks for the web development. This tutorial covers five most commonly used `python` libraries which are used for web development. All the mentioned libraries in this tutorial are the first choice in certain project-specific conditions/requirements. Also, while trying to select the libraries, the developers interest (based on their queries and community support) is considered.
