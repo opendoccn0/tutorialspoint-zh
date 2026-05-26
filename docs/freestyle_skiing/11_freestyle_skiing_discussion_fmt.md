@@ -1,0 +1,7 @@
+# 讨论自由式滑雪
+
+***
+
+自由式滑雪是一项速度和高度的比赛。这项比赛是在大雪场上进行的。玩家需要沿着斜坡状结构（称为`内跑`）向下移动。玩家必须以尽可能大的力量跳出其中，并需要沿着陡峭的山坡飞行。它包括莫高尔式、交叉式、天线式和许多其他款式。本教程将指导您了解一些有关自由式滑雪的基本知识。虽然“怎么玩”部分不够详细，但足以补充这个游戏必要的礼仪。
+
+[https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df32845b23705a74%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff243f339b6e8c78%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Ffreestyle_skiing%2Ffreestyle_skiing_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://www.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df32845b23705a74%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff243f339b6e8c78%26relation%3Dparent.parent&color_scheme=light&container_width=1287&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Ffreestyle_skiing%2Ffreestyle_skiing_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=) [*打印*](/cgi-bin/printpage.cgi)
