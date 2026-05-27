@@ -1,0 +1,1 @@
+# Teradata 高级版
