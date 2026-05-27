@@ -1,0 +1,7 @@
+# 讨论女性领导力
+
+* * *
+
+妇女在社会中扮演着多重角色。女性已开始进入昔日男性主导的领导职位。由于全球化的不断发展和发展中国家新市场的开放，尤其是世界上大多数国家的民主化，我们正在见证新的女性领导人阶层的出现。本教程详细介绍了“女性领导力”。它分为几个重要的章节，每个章节都讨论女性领导力的一个重要方面。它还介绍了世界著名的女性领导人，她们是世界上许多其他女性的榜样。
+
+[https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df236d577c369328%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff6159b74050e7%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fwomen_in_leadership%2Fwomen_in_leadership_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df236d577c369328%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff6159b74050e7%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fwomen_in_leadership%2Fwomen_in_leadership_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
