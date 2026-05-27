@@ -1,0 +1,7 @@
+# 讨论涡轮齿轮
+
+* * *
+
+`TurboGears`是一个Python Web应用程序框架，由许多模块组成。它是围绕 MVC 架构设计的，类似于 Ruby on Rails 或 Struts。`TurboGears` 旨在使 Python 中的快速 Web 应用程序开发变得更容易且更受支持。`TurboGears` 是一个用 Python 编写的 Web 应用程序框架。`TurboGears` 遵循模型-视图-控制器范式，就像大多数现代 Web 框架（如 Rails、Django、Struts 等）一样。这是一个基本教程，涵盖了 `TurboGears` 的所有基础知识。
+
+[https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2553a557b21a74%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ffd28e4271457b8%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fturbogears%2Fturbogears_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df2553a557b21a74%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ffd28e4271457b8%26relation%3Dparent.parent&color_scheme=light&container_width=1503&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fturbogears%2Fturbogears_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
