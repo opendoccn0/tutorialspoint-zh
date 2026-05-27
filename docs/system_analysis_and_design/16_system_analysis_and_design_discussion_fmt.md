@@ -1,0 +1,7 @@
+# 讨论系统分析与设计
+
+系统分析和设计是一个活跃的领域，分析师不断学习新方法和不同技术，以更有效和高效地构建系统。系统分析和设计的首要目标是改进组织系统。本教程提供对系统特性、系统设计及其开发过程的基本了解。这是一本很好的入门指南，概述了构建系统所需的所有概念。
+
+```
+[https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df12f19811b2fd18%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3b69156cf24d5c%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fsystem_analysis_and_design%2Fsystem_analysis_and_design_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=](https://web.facebook.com/v2.3/plugins/comments.php?app_id=471319149685276&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df12f19811b2fd18%26domain%3D127.0.0.1%26is_canvas%3Dfalse%26origin%3Dhttp%253A%252F%252F127.0.0.1%252Ff3b69156cf24d5c%26relation%3Dparent.parent&color_scheme=light&container_width=1286&height=100&href=http%3A%2F%2Fwww.tutorialspoint.com%2Fsystem_analysis_and_design%2Fsystem_analysis_and_design_discussion.htm&locale=en_US&numposts=5&sdk=joey&version=v2.3&width=)
+```
