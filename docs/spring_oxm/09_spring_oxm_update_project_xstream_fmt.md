@@ -1,0 +1,110 @@
+# Spring OXM - 更新项目 XStream
+
+更新 `pom.xml` 的内容以具有 xstream 依赖项，如下所示 -
+
+*pom.xml*
+
+```xml
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+<modelVersion>4.0.0</modelVersion>
+   <groupId>com.tutorialspoint</groupId>
+   <artifactId>springoxm</artifactId>
+   <version>0.0.1-SNAPSHOT</version>
+   <name>Spring OXM</name>
+   <description>Spring OXM Project</description>
+   <properties>
+      <org.springframework.version>4.3.7.RELEASE</org.springframework.version>
+      <org.hibernate.version>5.2.9.Final</org.hibernate.version>
+      <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+      <java.version>1.8</java.version>    
+   </properties> 	
+   <dependencies>
+      <dependency>
+         <groupId>org.springframework</groupId>
+         <artifactId>spring-context</artifactId>
+         <version>${org.springframework.version}</version>
+         <scope>compile</scope>
+      </dependency>
+      <dependency>
+         <groupId>org.springframework</groupId>
+         <artifactId>spring-oxm</artifactId>
+         <version>${org.springframework.version}</version>
+         <scope>compile</scope>
+      </dependency>
+      <dependency>
+         <groupId>com.thoughtworks.xstream</groupId>
+         <artifactId>xstream</artifactId>
+         <version>1.4.8</version>
+         <scope>compile</scope>
+      </dependency>     
+   </dependencies>
+   <build>
+      <plugins>
+         <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <version>3.1</version>
+            <configuration>
+               <source>${java.version}</source>
+               <target>${java.version}</target>
+            </configuration>
+         </plugin>
+      </plugins>
+   </build>
+</project>
+```
+
+更新类 `Student.java`，如下所示。
+
+*学生.java*
+
+```java
+package com.tutorialspoint.oxm.model;
+
+public class Student {
+   String name;
+   int age;
+   int id;
+
+public String getName(){
+      return name;
+   }
+   public void setName(String name){
+      this.name = name;
+   }
+   public int getAge(){
+      return age;
+   }
+   public void setAge(int age){
+      this.age = age;
+   }
+   public int getId(){
+      return id;
+   }
+   public void setId(int id){
+      this.id = id;
+   }
+}
+```
+
+使用以下内容更新 `src → main → resources` 中的 `applicationcontext.xml` 以使用 `XStreamMarshaller`。`XStreamMarshaller` 对象可用于编组和解组。
+
+*应用程序上下文.xml*
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>  
+<beans xmlns="http://www.springframework.org/schema/beans"  
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  
+   xmlns:oxm="http://www.springframework.org/schema/oxm"  
+   xsi:schemaLocation="http://www.springframework.org/schema/beans   
+   http://www.springframework.org/schema/beans/spring-beans-3.0.xsd   
+   http://www.springframework.org/schema/oxm  
+   http://www.springframework.org/schema/oxm/spring-oxm-3.0.xsd">
+
+<bean id="xstreamMarshaller" class="org.springframework.oxm.xstream.XStreamMarshaller">  
+      <property name="annotatedClasses" value="com.tutorialspoint.oxm.model.Student"></property>  
+   </bean>   
+</beans>
+```
